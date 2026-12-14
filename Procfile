@@ -1,1 +1,1 @@
-worker: python v18.py
+worker: python3 v18.py
